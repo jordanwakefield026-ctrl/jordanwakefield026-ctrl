@@ -84,7 +84,7 @@ advisories, and hands-on cybersecurity projects.
 ## Connect With Me
 
 - Location: Greenville, South Carolina
-- LinkedIn: Add LinkedIn URL
+- LinkedIn: https://www.linkedin.com/in/jordanmwakefield/
 
 ## Disclaimer
 
